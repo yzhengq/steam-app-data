@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T00:50:56.253Z",
+  "updatedAt": "2027-01-02T00:54:25.717Z",
   "source": "Steam Store search results",
   "counts": {
     "cards": 10830,
     "restricted": 0,
-    "nogame": 60872
+    "nogame": 60980
   },
   "categories": {
     "cards": [
